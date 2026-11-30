@@ -11,7 +11,7 @@ Pick the method that suits your platform:
 ### macOS / Linux / WSL (recommended)
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/IISweetHeartII/emux/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/sweetheart-dev/emux/main/install.sh | sh
 ```
 
 ### Homebrew
@@ -30,13 +30,13 @@ cargo install emux
 ### Windows (PowerShell)
 
 ```powershell
-irm https://raw.githubusercontent.com/IISweetHeartII/emux/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/sweetheart-dev/emux/main/install.ps1 | iex
 ```
 
 ### From source
 
 ```sh
-git clone https://github.com/IISweetHeartII/emux.git
+git clone https://github.com/sweetheart-dev/emux.git
 cd emux
 cargo build --release
 # Binary is at target/release/emux

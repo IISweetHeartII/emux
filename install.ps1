@@ -1,11 +1,11 @@
 # emux installer for Windows
 #
 # Usage:
-#   irm https://raw.githubusercontent.com/IISweetHeartII/emux/main/install.ps1 | iex
+#   irm https://raw.githubusercontent.com/sweetheart-dev/emux/main/install.ps1 | iex
 #
 $ErrorActionPreference = "Stop"
 
-$Repo = "IISweetHeartII/emux"
+$Repo = "sweetheart-dev/emux"
 $InstallDir = "$env:LOCALAPPDATA\emux\bin"
 
 # --- Detect architecture ---

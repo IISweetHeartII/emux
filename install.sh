@@ -2,11 +2,11 @@
 # emux installer — works on macOS, Linux, and WSL.
 #
 # Usage:
-#   curl -fsSL https://raw.githubusercontent.com/IISweetHeartII/emux/main/install.sh | sh
+#   curl -fsSL https://raw.githubusercontent.com/sweetheart-dev/emux/main/install.sh | sh
 #
 set -e
 
-REPO="IISweetHeartII/emux"
+REPO="sweetheart-dev/emux"
 INSTALL_DIR="/usr/local/bin"
 
 # --- Detect OS ---

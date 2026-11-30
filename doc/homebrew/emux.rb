@@ -6,7 +6,7 @@
 
 class Emux < Formula
   desc "A modern terminal multiplexer — zero config, session persistence, cross-platform"
-  homepage "https://github.com/IISweetHeartII/emux"
+  homepage "https://github.com/sweetheart-dev/emux"
   license "MIT"
 
   # Update these for each release
@@ -14,16 +14,16 @@ class Emux < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/IISweetHeartII/emux/releases/download/v#{version}/emux-v#{version}-aarch64-apple-darwin.tar.gz"
+      url "https://github.com/sweetheart-dev/emux/releases/download/v#{version}/emux-v#{version}-aarch64-apple-darwin.tar.gz"
       # sha256 "UPDATE_WITH_ACTUAL_SHA256"
     else
-      url "https://github.com/IISweetHeartII/emux/releases/download/v#{version}/emux-v#{version}-x86_64-apple-darwin.tar.gz"
+      url "https://github.com/sweetheart-dev/emux/releases/download/v#{version}/emux-v#{version}-x86_64-apple-darwin.tar.gz"
       # sha256 "UPDATE_WITH_ACTUAL_SHA256"
     end
   end
 
   on_linux do
-    url "https://github.com/IISweetHeartII/emux/releases/download/v#{version}/emux-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
+    url "https://github.com/sweetheart-dev/emux/releases/download/v#{version}/emux-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
     # sha256 "UPDATE_WITH_ACTUAL_SHA256"
   end
 

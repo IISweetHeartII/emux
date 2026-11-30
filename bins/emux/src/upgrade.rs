@@ -12,7 +12,7 @@ use std::process::Command;
 
 use sha2::{Digest, Sha256};
 
-const REPO: &str = "IISweetHeartII/emux";
+const REPO: &str = "sweetheart-dev/emux";
 const CURRENT_VERSION: &str = env!("CARGO_PKG_VERSION");
 
 /// Information about the latest GitHub release.

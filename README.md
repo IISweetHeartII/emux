@@ -8,7 +8,7 @@
 
 `tmux` ergonomics, `zellij` UX, built from scratch with AI-native IPC.
 
-[![CI](https://github.com/IISweetHeartII/emux/actions/workflows/ci.yml/badge.svg)](https://github.com/IISweetHeartII/emux/actions/workflows/ci.yml)
+[![CI](https://github.com/sweetheart-dev/emux/actions/workflows/ci.yml/badge.svg)](https://github.com/sweetheart-dev/emux/actions/workflows/ci.yml)
 [![codecov](https://codecov.io/gh/IISweetHeartII/emux/graph/badge.svg)](https://codecov.io/gh/IISweetHeartII/emux)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Crates.io](https://img.shields.io/crates/v/emux.svg)](https://crates.io/crates/emux)
@@ -52,13 +52,13 @@ Terminal multiplexers haven't changed much in decades. tmux requires cryptic con
 **macOS / Linux / WSL:**
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/IISweetHeartII/emux/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/sweetheart-dev/emux/main/install.sh | sh
 ```
 
 **Windows (PowerShell):**
 
 ```powershell
-irm https://raw.githubusercontent.com/IISweetHeartII/emux/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/sweetheart-dev/emux/main/install.ps1 | iex
 ```
 
 ### Cargo install
@@ -76,7 +76,7 @@ brew install emux
 
 ### Prebuilt binaries
 
-Download from [GitHub Releases](https://github.com/IISweetHeartII/emux/releases/latest). Binaries are available for:
+Download from [GitHub Releases](https://github.com/sweetheart-dev/emux/releases/latest). Binaries are available for:
 
 | Platform        | Architecture |
 |-----------------|-------------|
@@ -91,7 +91,7 @@ Download from [GitHub Releases](https://github.com/IISweetHeartII/emux/releases/
 ### From source
 
 ```sh
-git clone https://github.com/IISweetHeartII/emux.git
+git clone https://github.com/sweetheart-dev/emux.git
 cd emux
 cargo build --release
 # Binary: target/release/emux
@@ -528,8 +528,8 @@ Contributions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for build inst
 
 ## Community
 
-- [GitHub Discussions](https://github.com/IISweetHeartII/emux/discussions) -- Questions, ideas, show & tell
-- [GitHub Issues](https://github.com/IISweetHeartII/emux/issues) -- Bug reports, feature requests
+- [GitHub Discussions](https://github.com/sweetheart-dev/emux/discussions) -- Questions, ideas, show & tell
+- [GitHub Issues](https://github.com/sweetheart-dev/emux/issues) -- Bug reports, feature requests
 - [Code of Conduct](CODE_OF_CONDUCT.md)
 - [Security Policy](SECURITY.md)
 

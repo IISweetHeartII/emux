@@ -15,7 +15,7 @@ please report it responsibly.
 
 **DO NOT** open a public GitHub issue for security vulnerabilities.
 
-Instead, please use [GitHub Security Advisories](https://github.com/IISweetHeartII/emux/security/advisories/new) to report vulnerabilities privately.
+Instead, please use [GitHub Security Advisories](https://github.com/sweetheart-dev/emux/security/advisories/new) to report vulnerabilities privately.
 
 Include the following in your report:
 

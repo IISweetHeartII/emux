@@ -14,7 +14,7 @@ Please note that this project has a [Code of Conduct](CODE_OF_CONDUCT.md). By pa
 ### Clone and build
 
 ```sh
-git clone https://github.com/IISweetHeartII/emux.git
+git clone https://github.com/sweetheart-dev/emux.git
 cd emux
 make setup          # install pre-commit hook (fmt + clippy)
 cargo build --workspace
@@ -290,8 +290,8 @@ Look for issues labeled `good first issue` if any are available.
 
 ## Questions?
 
-- **Discussions:** [GitHub Discussions](https://github.com/IISweetHeartII/emux/discussions)
-- **Issues:** [GitHub Issues](https://github.com/IISweetHeartII/emux/issues)
+- **Discussions:** [GitHub Discussions](https://github.com/sweetheart-dev/emux/discussions)
+- **Issues:** [GitHub Issues](https://github.com/sweetheart-dev/emux/issues)
 - **Security:** See [SECURITY.md](SECURITY.md) for vulnerability reporting
 
 We're happy to help you get started.

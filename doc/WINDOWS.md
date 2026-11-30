@@ -20,7 +20,7 @@ emux supports Windows 10 and later with native ConPTY, WSL, and Windows Terminal
 ### PowerShell (recommended)
 
 ```powershell
-irm https://raw.githubusercontent.com/IISweetHeartII/emux/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/sweetheart-dev/emux/main/install.ps1 | iex
 ```
 
 This downloads the correct prebuilt binary for your architecture (x86_64 or aarch64) and places it in your PATH.
@@ -36,7 +36,7 @@ Requires Rust 1.85+ and the MSVC toolchain.
 ### From source
 
 ```powershell
-git clone https://github.com/IISweetHeartII/emux.git
+git clone https://github.com/sweetheart-dev/emux.git
 cd emux
 cargo build --release
 # Binary: target\release\emux.exe
@@ -44,7 +44,7 @@ cargo build --release
 
 ### Prebuilt binaries
 
-Download from [GitHub Releases](https://github.com/IISweetHeartII/emux/releases/latest):
+Download from [GitHub Releases](https://github.com/sweetheart-dev/emux/releases/latest):
 
 | Binary                   | Architecture |
 |--------------------------|--------------|
